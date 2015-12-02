@@ -19,7 +19,7 @@ Julklappar – idéer
 17.	Egna former av pepparkakor
 18.	Rita en teckning
 19.	Jul-loppa
-20.	5 i rad/wordart med god jul
+20.	Boll av folie som kattleksak
 21.	Handledsvärmare av avklippta strumpor
 22.	Ta massa skit i en låda och tejpa ihop till en boll
 23.	CSN KOMMER!
