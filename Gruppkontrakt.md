@@ -1,4 +1,4 @@
-Ambitionsnivå
+**Ambitionsnivå**
 Alla: Strax ovanför vår nuvarande kunskapsnivå men samtidigt realistisk, beroende på tidsramen. 
 Allt förarbete och planering tillsammans för att kunna dela upp det som behövs. 
 Sprida ut arbetet jämt över tiden. Få förarbetet klart snabbt för att kunna få tid till eventuella komplikationer. Prioritera det viktiga. 
