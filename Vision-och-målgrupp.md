@@ -1,0 +1,1 @@
+Vi vill skapa en julkalender för studenter med tunn plånbok som ger förslag på gör-det-själv-julklappar vars ambitionsnivå är kopplad till antalet dagar kvar till julafton.
