@@ -20,7 +20,7 @@ Julklappar – idéer
 18.	Rita en teckning
 19.	Jul-loppa
 20.	5 i rad/wordart med god jul
-21.	
+21.	Handledsvärmare av avklippta strumpor
 22.	Ta massa skit i en låda och tejpa ihop till en boll
 23.	CSN KOMMER!
 24.	Köp en fin julklapp
