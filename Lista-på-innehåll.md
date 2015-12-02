@@ -22,3 +22,5 @@ Julklappar – idéer
 20.	5 i rad/wordart med god jul
 21.	
 22.	Ta massa skit i en låda och tejpa ihop till en boll
+23.	CSN KOMMER!
+24.	Köp en fin julklapp
