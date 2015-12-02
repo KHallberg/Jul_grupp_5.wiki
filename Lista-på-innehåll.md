@@ -1,26 +1,27 @@
 Julklappar – idéer 
 
-1.	Eget läppbalsam
-2.	Egen fluga
-3.	Nyckelring som en björn
-4.	Koppar med mönster av nagellack
-5.	Tavla med alfapet-bokstäver
-6.	Vas av metallburk och rep
-7.	Eget bokmärke
-8.	Tomtar av toarullar
-9.	Origami
-10.	Pepparkakor med egna former
-11.	Snögubbe av kapsyler
-12.	Tomteluva av tidningspapper
-13.	Jul-loppa
-14.	Kuponghäfte
-15.	Pappersflygplan
-16.	Rita en teckning
-17.	Sjung en sång!
-18.	Snöflinga av tops
-19.	Skjorta av 20-lapp
-20.	Boll av folie som kattleksak
-21.	Handledsvärmare av avklippta strumpor
-22.	Ta massa skit i en låda och tejpa ihop till en boll
-23.	CSN KOMMER!
-24.	Köp en fin julklapp
+
+1.	Eget läppbalsam (recept)
+2.	Egen fluga av en boksida (film)
+3.	Nyckelring som en björn (film)
+4.	Koppar med mönster av nagellack (internet)
+5.	Tavla med alfapet-bokstäver (internet)
+6.	Vas av metallburk och rep (internet)
+7.	Eget bokmärke (film, Nicolina)
+8.	Tomtar av toarullar (film)
+9.	Origami (film)
+10.	Pepparkakor med egna former (bild, Nicolina)
+11.	Snögubbe av kapsyler (internet)
+12.	Hatt av tidningspapper (internet)
+13.	Jul-loppa (film)
+14.	Kuponghäfte (text)
+15.	Pappersflygplan (film)
+16.	Rita en teckning (bild och text)
+17.	Sjung en sång! (lyrics)
+18.	Snöflinga av tops (bild)
+19.	Skjorta av 20-lapp (film)
+20.	Boll av folie som kattleksak (bild/film)
+21.	Handledsvärmare av avklippta strumpor (film)
+22.	Ta massa skit i en låda och tejpa ihop till en boll (text)
+23.	CSN KOMMER! (internet)
+24.	Köp en fin julklapp (internet)
